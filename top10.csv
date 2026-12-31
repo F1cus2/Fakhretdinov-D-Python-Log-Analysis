@@ -1,0 +1,11 @@
+event,count
+Windows 4703 · Изменение привилегий токена,30498
+Windows 4672 · Особые привилегии при входе,3814
+Windows 4674 · Операция с привилегированным объектом,1596
+DNS · kv401-prod.dodsp.mp.microsoft.com.nsatc.net,1030
+DNS · array405-prod.dodsp.mp.microsoft.com.nsatc.net,947
+Windows 4670 · Изменение прав на объект,520
+DNS · array404-prod.dodsp.mp.microsoft.com.nsatc.net,506
+DNS · v10-win.vortex.data.microsoft.com.akadns.net,409
+DNS · asimov-win.settings.data.microsoft.com.akadns.net,317
+DNS NXDOMAIN · 192.168.225.111,257
